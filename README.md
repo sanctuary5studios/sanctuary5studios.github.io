@@ -26,6 +26,9 @@ Plain static HTML on GitHub Pages: no build step, no dependencies.
 - `assets/site.css` Design system (dark navy by default, light theme via the toggle)
 - `assets/site.js` Interactions and enquiry delivery
 
+## Security policy
+Every page starts with a Content-Security-Policy `<meta>` tag (between the `<!-- security policy -->` comments), because GitHub Pages can't send security headers. It only allows this site's own files, Google Fonts, and form submissions to Formspree, and each page's inline scripts by their SHA-256 hash. If you add or change an inline `<script>`, or add a third-party script, image, font or form service, update that page's policy or the browser will block it. Check the browser console for "Content Security Policy" messages after any change.
+
 ## Enquiry forms
 All forms send through one function in `assets/site.js`. Set `SITE_CONFIG.formEndpoint`
 at the top of that file to a Formspree (or compatible) form URL, for example
