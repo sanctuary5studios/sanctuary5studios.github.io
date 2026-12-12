@@ -18,6 +18,7 @@ Plain static HTML on GitHub Pages: no build step, no dependencies.
 - `testers.html`, `test/` Former Snuggle Sanctuary tester pages, now redirects to `snuggle-sanctuary.html` so old shared links still work
 - `privacy.html`, `account-deletion.html` Snuggle Sanctuary policy pages
 - `music-player-adventure/privacy/` Music Player Adventure (Android) privacy policy, linked from Google Play
+- `paper-sanctuary/privacy/` Paper Sanctuary (Android, Google Play Games on PC, Windows) privacy policy, linked from Google Play and from the game's Settings
 - `apps/` Software overview: lists our own apps. Add new apps to the `SOFTWARE` list in the site generator so they appear here and in the Software menu
 - `karaoke/` Sanctuary Five Studios Karaoke product page, with `privacy/`, `licence/`, `open-source/` and `how-we-built-it/`. The installer is hosted on GitHub Releases (tag `karaoke-v1.2.0`), not in this repository. The SmartScreen note on the product page is marked with an HTML comment for easy removal once the installer is code-signed
 - `404.html`, `sitemap.xml`, `robots.txt`
