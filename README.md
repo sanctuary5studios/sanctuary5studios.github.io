@@ -18,6 +18,7 @@ Plain static HTML on GitHub Pages: no build step, no dependencies.
 - `testers.html`, `test/` Former Snuggle Sanctuary tester pages, now redirects to `snuggle-sanctuary.html` so old shared links still work
 - `privacy.html`, `account-deletion.html` Snuggle Sanctuary policy pages
 - `music-player-adventure/privacy/` Music Player Adventure (Android) privacy policy, linked from Google Play
+- `paper-sanctuary/` Paper Sanctuary game page (images in `img/paper-sanctuary/`, taken from its Google Play listing)
 - `paper-sanctuary/privacy/` Paper Sanctuary (Android, Google Play Games on PC, Windows) privacy policy, linked from Google Play and from the game's Settings
 - `paper-sanctuary/terms/` Paper Sanctuary terms of service, linked from Google Play (trader status) and the privacy policy
 - `apps/` Software overview: lists our own apps. Add new apps to the `SOFTWARE` list in the site generator so they appear here and in the Software menu
