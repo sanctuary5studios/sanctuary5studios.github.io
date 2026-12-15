@@ -590,6 +590,10 @@ a:hover .go svg{transform:translateX(4px)}
 .btn.accent,.btn.brand{color:#04101C}
 :root[data-theme="light"] .btn.accent,:root[data-theme="light"] .btn.brand{color:#fff}
 
+/* ---------- Paper Sanctuary ---------- */
+.project-paper-sanctuary{--accent:#7DB8F0;--accent2:#F28B6B;--glow:rgba(125,184,240,.14)}
+:root[data-theme="light"] .project-paper-sanctuary{--accent:#2563EB;--accent2:#C2410C}
+
 /* ---------- World Travel Adventures ---------- */
 .project-world-travel-adventures{--accent:#38BDF8;--accent2:#FBBF24;--glow:rgba(56,189,248,.14)}
 :root[data-theme="light"] .project-world-travel-adventures{--accent:#0284C7;--accent2:#B45309}
